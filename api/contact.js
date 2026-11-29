@@ -64,5 +64,30 @@ export async function POST(request) {
     return json(403, { ok: false, error: "captcha" });
   }
 
+  const password = process.env.GMAIL_APP_PASSWORD;
+  if (!password) {
+    console.error("GMAIL_APP_PASSWORD is not set");
+    return json(500, { ok: false, error: "send" });
+  }
+
+  try {
+    const { createTransport } = await import("nodemailer");
+    const transport = createTransport({
+      host: "smtp.gmail.com",
+      port: 465,
+      secure: true,
+      auth: { user: "hey@hagar-talmon.com", pass: password }
+    });
+    await transport.sendMail({
+      from: "האתר של הגר טלמון <hey@hagar-talmon.com>",
+      to: "hey@hagar-talmon.com",
+      subject: "פנייה חדשה מהאתר",
+      text: ["שם: " + name, "טלפון: " + phone, "", message || "—"].join("\n")
+    });
+  } catch (error) {
+    console.error("mail failed", error instanceof Error ? error.message : "send");
+    return json(502, { ok: false, error: "send" });
+  }
+
   return json(200, { ok: true });
 }

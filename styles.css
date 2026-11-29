@@ -202,6 +202,7 @@ p { margin: 0 0 1em; }
 .fit p:last-child { margin-bottom: 0; }
 .fit h3 { margin: 2.4rem 0 .9rem; font-size: clamp(1.35rem, 2vw, 1.6rem); }
 .fit-note { font-style: italic; color: var(--rose); }
+.fit .fit-note { font-size: .92em; }
 
 .who h2 { margin: 0 0 1.4rem; }
 .who-more p:last-child { margin-bottom: 0; }
@@ -809,19 +810,19 @@ html.js-snap { scroll-behavior: auto; scroll-snap-type: none !important; }
   .about-row .frame-portrait { max-width: 176px; padding: 10px 16px 10px 0; }
   .frame-portrait::before { left: 8px; }
   .about-sub { margin: 0 0 .65rem; font-size: 1.72rem; }
-  .about-details { margin: .7rem 0 0; }
+  .about-details { margin: .7rem 0 0; font-size: .9em; }
   .about .list li { padding: .45rem 1.35rem .45rem 0; font-size: 1.05rem; }
   .about .reveal { width: 100%; }
 
   .contact.m-screen {
     justify-content: center;
     padding-top: calc(var(--header-h) + .15rem);
-    padding-bottom: 3.6rem;
+    padding-bottom: 4.4rem;
     font-size: .84rem;
     line-height: 1.35;
   }
   .contact .container { padding: 0 1rem; }
-  .contact .split { grid-template-columns: 1fr; gap: .4rem; }
+  .contact .split { grid-template-columns: 1fr; gap: .28rem; }
   .contact.m-screen h2 { margin: 0 0 .15rem; font-size: 1.02rem; line-height: 1.25; font-weight: 300; }
   .contact.m-screen p { margin: 0; }
   .contact.m-screen .disclaimer { margin-top: .15rem; }
@@ -829,7 +830,7 @@ html.js-snap { scroll-behavior: auto; scroll-snap-type: none !important; }
   .contact-list { margin: .2rem 0 0; }
   .contact-list li { gap: .55rem; padding: .12rem 0; }
   .contact-list span { min-width: 58px; font-size: .75rem; }
-  .contact-form { padding: .55rem .75rem; gap: .22rem; }
+  .contact-form { padding: .45rem .7rem; gap: .14rem; }
   .form-title { font-size: .98rem; margin: 0; }
   .contact-form label { font-size: .75rem; gap: 0; }
   .contact-form input,
@@ -838,7 +839,7 @@ html.js-snap { scroll-behavior: auto; scroll-snap-type: none !important; }
   .contact-form .btn { margin-top: 0; padding: .4rem 1.1rem; }
   .recaptcha-note { font-size: .62rem; line-height: 1.3; }
   .form-status { min-height: 0; }
-  .site-footer { margin-top: .3rem; padding: .3rem .6rem 0; font-size: .66rem; }
+  .contact.m-screen .site-footer { margin-top: .25rem; padding: .35rem .6rem 0; font-size: .66rem; }
   .footer-mark { display: none; }
   .site-footer .disclaimer { margin-top: .15rem; font-size: .62rem; line-height: 1.3; }
 

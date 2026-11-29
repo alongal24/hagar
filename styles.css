@@ -36,7 +36,7 @@
   --peach: #f2a48f;
   --line: rgba(29, 43, 54, .1);
 
-  --font-body: "Assistant", system-ui, sans-serif;
+  --font-body: "Narkiss Yair Variable", "Tel Aviv Modernist", "Assistant", system-ui, sans-serif;
   --font-head: "Narkiss Yair Variable", "Tel Aviv Modernist", "Frank Ruhl Libre", sans-serif;
 
   --header-h: 96px;
@@ -52,6 +52,7 @@ html, body { overflow-x: clip; }
 body {
   margin: 0;
   font-family: var(--font-body);
+  font-weight: 300;
   font-size: 1.125rem;
   line-height: 1.8;
   color: var(--text);
@@ -155,7 +156,7 @@ p { margin: 0 0 1em; }
 }
 
 .brand { display: flex; align-items: center; gap: .75rem; text-decoration: none; }
-.brand-mark { width: 34px; height: 34px; color: var(--rose); flex-shrink: 0; }
+.brand-mark { width: 52px; height: auto; flex-shrink: 0; }
 .brand-text { display: flex; flex-direction: column; line-height: 1.15; }
 .brand-name { font-family: var(--font-head); font-size: 1.45rem; color: var(--ink); }
 .brand-tag { font-size: .8rem; color: var(--muted); }
@@ -176,6 +177,7 @@ p { margin: 0 0 1em; }
 
 .panel {
   position: relative;
+  min-height: 100svh;
   padding: 6rem 0;
   display: flex;
   flex-direction: column;
@@ -188,10 +190,10 @@ p { margin: 0 0 1em; }
 }
 .bg-blush { background: var(--blush); }
 .bg-sage { background: var(--sage-soft); }
-.fit { text-align: center; }
+.fit { text-align: start; }
 .fit h2 { margin: 0 0 1.4rem; }
 .fit p {
-  margin: 0 auto 1rem;
+  margin: 0 0 1rem;
   max-width: 40rem;
   font-size: 1.15rem;
   line-height: 1.75;
@@ -499,7 +501,7 @@ p { margin: 0 0 1em; }
   border-top: 1px solid var(--line);
 }
 .site-footer p { margin: 0; }
-.footer-mark { width: 26px; height: 26px; color: var(--rose); margin-bottom: .5rem; }
+.footer-mark { width: 36px; height: auto; margin: 0 auto .5rem; }
 .site-footer .disclaimer { margin: .6rem auto 0; max-width: 46rem; font-size: .85rem; line-height: 1.7; }
 .disclaimer a { color: var(--rose); }
 

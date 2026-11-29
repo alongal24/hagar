@@ -35,7 +35,7 @@
         const top = clamp(sec.offsetTop - h);
         pts.push(top);
         const bottom = clamp(sec.offsetTop + sec.offsetHeight - vh);
-        if (bottom - top > 24) pts.push(bottom);
+        if (bottom - top > vh * 0.35) pts.push(bottom);
       });
       pts.push(maxScroll());
       const sorted = [...new Set(pts.map(Math.round))].sort((a, b) => a - b);

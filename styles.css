@@ -198,7 +198,17 @@ p { margin: 0 0 1em; }
   color: var(--ink);
 }
 .fit p:last-child { margin-bottom: 0; }
+.fit h3 { margin: 2.4rem 0 .9rem; font-size: clamp(1.35rem, 2vw, 1.6rem); }
 .fit-note { font-style: italic; color: var(--rose); }
+
+.who h2 { margin: 0 0 1.4rem; }
+.who p:last-child { margin-bottom: 0; }
+.who a {
+  color: var(--rose);
+  text-underline-offset: .18em;
+  transition: color .3s var(--ease);
+}
+.who a:hover { color: var(--ink); }
 .bg-deep { background: var(--sage-deep); color: rgba(255, 255, 255, .78); }
 .bg-deep .eyebrow { color: var(--peach); }
 
@@ -739,6 +749,7 @@ html.js-snap { scroll-behavior: auto; scroll-snap-type: none !important; }
   .hero-row .hero-intro,
   .hero-row .frame-hero,
   .about-row > *,
+  .who,
   .fit,
   .contact-split > *,
   .site-footer {

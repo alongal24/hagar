@@ -399,18 +399,24 @@ p { margin: 0 0 1em; }
 
 /* ---------- Contact ---------- */
 
-.contact { padding-bottom: 0; }
+.contact { padding-bottom: 0; font-family: var(--font-body); font-weight: 300; }
+.contact h2,
+.contact .form-title,
+.contact .eyebrow,
+.contact .btn { font-family: var(--font-body); font-weight: 300; }
+.contact h2 { font-size: 1.35rem; line-height: 1.3; margin: 0 0 .35rem; }
 .contact-split { flex: 1; align-items: center; }
+.contact .site-footer { margin-top: 2.2rem; padding-top: 1.35rem; }
 
-.contact-list { list-style: none; padding: 0; margin: 2rem 0 0; }
+.contact-list { list-style: none; padding: 0; margin: 1.25rem 0 0; }
 .contact-list li {
   display: flex;
-  gap: 1.5rem;
-  padding: .8rem 0;
+  gap: 1.15rem;
+  padding: .55rem 0;
   border-bottom: 1px solid var(--line);
 }
 .contact-list li:first-child { border-top: 1px solid var(--line); }
-.contact-list span { min-width: 80px; color: var(--rose); font-weight: 600; font-size: .95rem; }
+.contact-list span { min-width: 80px; color: var(--rose); font-weight: 300; font-size: .95rem; }
 .contact-list a { text-decoration: none; color: var(--ink); transition: color .3s var(--ease); }
 .contact-list a:hover { color: var(--rose); }
 .contact-list a.wa-link {
@@ -431,13 +437,13 @@ p { margin: 0 0 1em; }
 .contact-form {
   position: relative;
   background: #fff;
-  padding: 2.75rem;
+  padding: 2rem 2.1rem;
   display: flex;
   flex-direction: column;
-  gap: 1.2rem;
+  gap: .85rem;
   box-shadow: 0 30px 60px -40px rgba(29, 43, 54, .35);
 }
-.form-title { font-family: var(--font-head); font-size: 1.45rem; color: var(--ink); margin: 0 0 .25rem; }
+.form-title { font-family: var(--font-body); font-weight: 300; font-size: 1.15rem; color: var(--ink); margin: 0 0 .1rem; }
 .contact-form label { display: flex; flex-direction: column; gap: .35rem; font-size: .95rem; color: var(--ink); }
 .contact-form small { color: var(--muted); font-size: .85rem; }
 .contact-form input,
@@ -816,7 +822,7 @@ html.js-snap { scroll-behavior: auto; scroll-snap-type: none !important; }
   }
   .contact .container { padding: 0 1rem; }
   .contact .split { grid-template-columns: 1fr; gap: .4rem; }
-  .contact.m-screen h2 { margin: 0; font-size: 1.15rem; line-height: 1.25; }
+  .contact.m-screen h2 { margin: 0 0 .15rem; font-size: 1.02rem; line-height: 1.25; font-weight: 300; }
   .contact.m-screen p { margin: 0; }
   .contact.m-screen .disclaimer { margin-top: .15rem; }
   .contact .eyebrow { margin-bottom: .05rem; }

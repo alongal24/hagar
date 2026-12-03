@@ -36,7 +36,7 @@
   --peach: #f2a48f;
   --line: rgba(29, 43, 54, .1);
 
-  --font-body: "Narkiss Yair Variable", "Tel Aviv Modernist", "Assistant", system-ui, sans-serif;
+  --font-body: "Assistant", "Tel Aviv Modernist", system-ui, sans-serif;
   --font-head: "Narkiss Yair Variable", "Tel Aviv Modernist", "Frank Ruhl Libre", sans-serif;
 
   --header-h: 96px;
@@ -426,10 +426,10 @@ p { margin: 0 0 1em; }
 /* ---------- Contact ---------- */
 
 .contact { padding-bottom: 0; font-family: var(--font-body); font-weight: 300; }
-.contact h2,
 .contact .form-title,
 .contact .eyebrow,
 .contact .btn { font-family: var(--font-body); font-weight: 300; }
+.contact h2 { font-family: var(--font-head); font-weight: 400; }
 .contact h2 { font-size: 1.35rem; line-height: 1.3; margin: 0 0 .35rem; }
 .contact-split { flex: 1; align-items: center; }
 .contact .site-footer { margin-top: 2.2rem; padding-top: 1.35rem; }
@@ -535,8 +535,6 @@ p { margin: 0 0 1em; }
 }
 .site-footer p { margin: 0; }
 .footer-mark { width: 36px; height: auto; margin: 0 auto .5rem; }
-.site-footer .disclaimer { margin: .6rem auto 0; max-width: 46rem; font-size: .85rem; line-height: 1.7; }
-.disclaimer a { color: var(--rose); }
 
 .footer-links a { color: var(--rose); }
 
@@ -850,7 +848,6 @@ html.js-snap { scroll-behavior: auto; scroll-snap-type: none !important; }
   .contact .split { grid-template-columns: 1fr; gap: .28rem; }
   .contact.m-screen h2 { margin: 0 0 .15rem; font-size: 1.02rem; line-height: 1.25; font-weight: 300; }
   .contact.m-screen p { margin: 0; }
-  .contact.m-screen .disclaimer { margin-top: .15rem; }
   .contact .eyebrow { margin-bottom: .05rem; }
   .contact-list { margin: .2rem 0 0; }
   .contact-list li { gap: .55rem; padding: .12rem 0; }
@@ -866,7 +863,6 @@ html.js-snap { scroll-behavior: auto; scroll-snap-type: none !important; }
   .form-status { min-height: 0; }
   .contact.m-screen .site-footer { margin-top: .2rem; padding: .25rem .6rem 0; font-size: .66rem; }
   .footer-mark { width: 26px; margin: 0 auto .15rem; }
-  .site-footer .disclaimer { margin-top: .15rem; font-size: .62rem; line-height: 1.3; }
 
   .a11y { left: 14px; bottom: calc(16px + env(safe-area-inset-bottom, 0px)); }
   .a11y-toggle { width: 44px; height: 44px; }

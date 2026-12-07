@@ -97,9 +97,10 @@
       </div>
     </section>
 
-    <section class="panel bg-blush contact m-screen" id="contact">
+    <section class="panel bg-blush contact" id="contact">
       <div class="container split contact-split">
-        <div class="reveal">
+        <div class="contact-details m-screen">
+        <div class="contact-info reveal">
           <p class="eyebrow">יצירת קשר</p>
           <h2>אשמח להכיר אותך</h2>
           <ul class="contact-list">
@@ -115,9 +116,15 @@
             <li><span>מיקום</span>קליניקה ביד אליהו, תל אביב, או בזום</li>
           </ul>
         </div>
+          <footer class="site-footer">
+            <img class="footer-mark" src="images/logo.png" alt="">
+            <p class="footer-links">© <span id="year"></span> הגר טלמון · <a href="accessibility.html">הצהרת נגישות</a></p>
+          </footer>
+        </div>
 
+        <div class="contact-form-screen m-screen">
         <form class="contact-form reveal" id="contactForm" action="#contact" method="POST" accept-charset="UTF-8" novalidate>
-          <p class="form-title">השאירו פרטים ואחזור אליכם</p>
+          <p class="form-title">השאירו פרטים ואחזור אליכן</p>
           <input type="text" name="_honey" class="hp" tabindex="-1" autocomplete="off" aria-hidden="true">
           <label>
             שם
@@ -145,12 +152,8 @@
             <span id="formStatusText"></span>
           </p>
         </form>
+        </div>
       </div>
-
-      <footer class="site-footer">
-        <img class="footer-mark" src="images/logo.png" alt="">
-        <p class="footer-links">© <span id="year"></span> הגר טלמון · <a href="accessibility.html">הצהרת נגישות</a></p>
-      </footer>
     </section>
 
   </main>

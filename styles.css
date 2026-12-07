@@ -816,6 +816,7 @@ html.js-snap { scroll-behavior: auto; scroll-snap-type: none !important; }
   .hero-intro p { font-size: inherit; line-height: inherit; }
   .fit p { font-size: inherit; line-height: 1.48; max-width: none; margin-bottom: .55rem; }
   .fit h2 { margin-bottom: .55rem; }
+  .fit.m-screen { padding-top: calc(var(--header-h) + 3.4rem); }
   .fit.m-screen h3 { margin: 2.15rem 0 .4rem; }
   .who h2 { margin-bottom: .55rem; }
 
@@ -867,6 +868,7 @@ html.js-snap { scroll-behavior: auto; scroll-snap-type: none !important; }
   .contact-details .footer-mark { width: 36px; margin: 0 auto .4rem; }
 
   .contact-form-screen.m-screen {
+    padding-top: calc(var(--header-h) + 3.4rem);
     padding-bottom: calc(76px + env(safe-area-inset-bottom, 0px));
   }
   .contact-form-screen .contact-form {
@@ -882,7 +884,7 @@ html.js-snap { scroll-behavior: auto; scroll-snap-type: none !important; }
     font-size: 1.05rem;
     padding: .48rem .05rem;
   }
-  .contact-form-screen textarea { min-height: 3.5rem; resize: none; }
+  .contact-form-screen textarea { height: 2.15rem; min-height: 0; resize: none; }
   .contact-form-screen .btn { margin-top: .1rem; padding: .8rem 1.7rem; font-size: 1.05rem; }
   .contact-form-screen .recaptcha-note { font-size: .8rem; line-height: 1.45; }
   .contact-form-screen .form-status { min-height: 0; }

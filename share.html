@@ -25,162 +25,151 @@
     }
 
     .card {
+      position: relative;
       width: 1080px;
       height: 1350px;
       background: #fffaf6;
       color: #4a5560;
-      font-family: "Assistant", system-ui, sans-serif;
-      font-weight: 300;
-      display: flex;
-      flex-direction: column;
+      font-family: "Tel Aviv Modernist", "Assistant", system-ui, sans-serif;
+      font-weight: 400;
       overflow: hidden;
+      text-align: center;
     }
 
-    .card-body {
-      flex: 1;
-      padding: 78px 88px 28px;
-      display: flex;
-      flex-direction: column;
+    .art {
+      position: absolute;
+      left: 50%;
+      top: 450px;
+      width: 1650px;
+      transform: translateX(-50%);
+      mix-blend-mode: multiply;
+      -webkit-mask-image: linear-gradient(to bottom, transparent 0%, #000 10%, #000 86%, transparent 100%);
+      mask-image: linear-gradient(to bottom, transparent 0%, #000 10%, #000 86%, transparent 100%);
     }
 
-    .who {
-      display: flex;
+    .top {
+      position: relative;
+      padding: 84px 80px 40px;
+    }
+
+    .brand {
+      display: inline-flex;
       align-items: center;
-      gap: 28px;
+      gap: 18px;
     }
-    .who img { width: 108px; height: auto; }
-    .who-name {
+    .brand img { width: 62px; height: auto; }
+    .brand-name {
       margin: 0;
       font-family: "Tel Aviv Modernist", "Assistant", sans-serif;
-      font-weight: 400;
-      font-size: 52px;
-      line-height: 1.15;
+      font-size: 40px;
       color: #1d2b36;
     }
-    .who-role {
-      margin: 8px 0 0;
-      font-size: 26px;
-      line-height: 1.35;
+    .role {
+      margin: 10px 0 0;
+      font-size: 24px;
+      letter-spacing: .02em;
       color: #7a838b;
-    }
-    .who-role b {
-      display: block;
-      margin-top: 2px;
-      font-weight: 400;
-      color: #b0707f;
     }
 
     h1 {
-      margin: 52px 0 0;
+      margin: 66px 0 0;
       font-family: "Tel Aviv Modernist", "Assistant", sans-serif;
       font-weight: 400;
-      font-size: 78px;
-      line-height: 1.12;
+      font-size: 76px;
+      line-height: 1.05;
       color: #1d2b36;
     }
     h1 em {
-      display: block;
-      margin-top: 6px;
       font-style: normal;
-      font-size: 86px;
       color: #b0707f;
     }
 
     .lead {
-      margin: 36px 0 0;
-      max-width: 820px;
-      font-size: 32px;
+      max-width: 860px;
+      margin: 40px auto 0;
+      font-size: 31px;
       line-height: 1.55;
       color: #4a5560;
     }
 
-    .block { margin-top: 42px; }
-    .label {
-      margin: 0 0 16px;
-      font-size: 22px;
-      font-weight: 400;
-      letter-spacing: .04em;
-      color: #b0707f;
-    }
-    .points { list-style: none; margin: 0; padding: 0; }
-    .points li {
+    .tags {
       display: flex;
+      justify-content: center;
       align-items: center;
-      gap: 16px;
-      margin: 0 0 12px;
-      font-size: 32px;
-      line-height: 1.35;
-      color: #1d2b36;
+      margin: 0;
+      padding: 0;
+      list-style: none;
     }
-    .points li::before {
+    .tags li {
+      font-size: 36px;
+      color: #f6d5cc;
+    }
+    .tags li + li::before {
       content: "";
-      width: 9px;
-      height: 9px;
+      display: inline-block;
+      width: 10px;
+      height: 10px;
+      margin: 0 30px;
       border-radius: 50%;
-      background: #b0707f;
-      flex: none;
-    }
-
-    .how {
-      margin: 8px 0 0;
-      font-size: 30px;
-      line-height: 1.55;
-    }
-    .span {
-      margin: 22px 0 0;
-      font-size: 28px;
-      color: #b0707f;
+      background: #f2a48f;
+      vertical-align: middle;
     }
 
     .foot {
-      background: #f8ebe6;
-      padding: 32px 88px 38px;
+      position: absolute;
+      left: 0;
+      right: 0;
+      bottom: 0;
+      height: 150px;
+      background: #2f4a42;
+      color: #fffaf6;
+      display: flex;
+      flex-direction: column;
+      gap: 6px;
+      align-items: center;
+      justify-content: center;
+      padding: 0 88px;
     }
-    .foot p { margin: 0; font-size: 28px; line-height: 1.45; color: #1d2b36; }
-    .foot .phone {
-      margin-top: 6px;
-      font-size: 36px;
-      font-weight: 400;
-      letter-spacing: .02em;
-      direction: ltr;
-      text-align: right;
+    .foot::before {
+      content: "";
+      position: absolute;
+      left: 0;
+      right: 0;
+      top: -39px;
+      height: 40px;
+      background: #2f4a42;
+      -webkit-mask: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 1080 40' preserveAspectRatio='none'%3E%3Cpath d='M0 40V22C180 -6 360 -4 540 18S900 44 1080 10V40Z'/%3E%3C/svg%3E") center / 100% 100% no-repeat;
+      mask: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 1080 40' preserveAspectRatio='none'%3E%3Cpath d='M0 40V22C180 -6 360 -4 540 18S900 44 1080 10V40Z'/%3E%3C/svg%3E") center / 100% 100% no-repeat;
+    }
+    .where {
+      margin: 0;
+      font-size: 25px;
+      line-height: 1.4;
+      color: rgba(238, 244, 240, .8);
     }
   </style>
 </head>
 <body>
     <article class="card" id="card">
-      <div class="card-body">
-        <header class="who">
+      <img class="art" src="images/Nurturing%20Hands%20in%20a%20Serene%20Landscape.png" alt="">
+
+      <header class="top">
+        <div class="brand">
           <img src="images/logo.png" alt="">
-          <div>
-            <p class="who-name">הגר טלמון</p>
-            <p class="who-role">עובדת סוציאלית MSW<b>מלווה בגישת B.O.T</b></p>
-          </div>
-        </header>
+          <p class="brand-name">הגר טלמון</p>
+        </div>
+        <p class="role">עובדת סוציאלית MSW · מלווה בגישת B.O.T</p>
 
-        <h1>לידה, הורות<em>ומה שביניהן</em></h1>
-
-        <p class="lead">ליווי רגשי לנשים ולזוגות. מרחב להתכונן ללידה, לעבד את חוויית הלידה, ולתת מקום למעבר להורות.</p>
-
-        <section class="block">
-          <p class="label">למי זה מתאים</p>
-          <ul class="points">
-            <li>להתכונן ללידה</li>
-            <li>לעבד חוויות ורגשות שנשארו אחריה</li>
-            <li>להתמודד עם אתגרי תחילת ההורות</li>
-          </ul>
-        </section>
-
-        <section class="block">
-          <p class="label">מה קורה בפועל</p>
-          <p class="how">דרך שיחה והקשבה רגישה נזהה יחד כוחות ומשאבים, ונחזק את תחושת הביטחון והמסוגלות.</p>
-          <p class="span">ממפגש אחד ועד ליווי מתמשך.</p>
-        </section>
-      </div>
+        <h1>לידה, הורות <em>ומה שביניהן</em></h1>        <p class="lead">המעבר לאימהוּת וחוויית הלידה הם אירועים עוצמתיים שפוגשים כל אחת אחרת, ופעמים רבות מבקשים לקבל עוד מקום.<br>אני מציעה מרחב שיאפשר פירוק ועיבוד של החוויות האלו, התבוננות ומפגש עם התחושות שעולות.</p>
+      </header>
 
       <footer class="foot">
-        <p>קליניקה ביד אליהו, תל אביב, או בזום</p>
-        <p class="phone" dir="ltr">054-795-4179</p>
+        <ul class="tags">
+          <li>לפני הלידה</li>
+          <li>אחרי הלידה</li>
+          <li>המעבר להורות</li>
+        </ul>
+        <p class="where">קליניקה ביד אליהו, תל אביב, או בזום</p>
       </footer>
     </article>
   <script>

@@ -292,7 +292,7 @@ p { margin: 0 0 1em; }
 }
 .portrait-shot { position: relative; display: block; overflow: hidden; }
 .frame-portrait img {
-  aspect-ratio: 532 / 1156;
+  aspect-ratio: 532 / 850;
   height: auto;
   object-fit: contain;
   object-position: center;
